@@ -29,12 +29,17 @@
 		</assets>
 	</extension>
 </addon>
-<addon id="repository.xstream" name="xStream Repository" version="1.0.1" provider-name="MaikPeters1511">
+<addon id="repository.xstream" name="xStream Repository" version="1.0.2" provider-name="MaikPeters1511">
     <extension point="xbmc.addon.repository" name="xStream Repository">
         <dir>
             <info compressed="false">https://maikpeters1511.github.io/xtream/repo/addons.xml</info>
             <checksum>https://maikpeters1511.github.io/xtream/repo/addons.xml.md5</checksum>
             <datadir zip="true">https://maikpeters1511.github.io/xtream/repo/</datadir>
+        </dir>
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Gujal00/smrzips/master/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
